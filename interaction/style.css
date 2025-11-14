@@ -1,0 +1,54 @@
+/* Menu (fermé) */
+.menu {
+    position: fixed;
+    top: 0;
+    left: -250px;     
+    width: 250px;
+    height: 100%;
+    background-color: #e75c5c;
+    text-decoration: white;
+    padding-top: 0px;
+    transition: 0.4s; 
+}
+
+/* menu ouvert */
+.menu.open {
+    left: 0;
+}
+
+a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.menu ul {
+    list-style-type: none; 
+    padding: 0;           
+    margin: 0;
+}
+
+.menu li {
+    margin: 15px 0;
+}
+
+.titre-principal {
+    text-align: center;
+    font-size: 60px; 
+    margin-top: 20px;
+    font-weight: bold;
+    color: #e75c5c;
+}
+
+.image-burger {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 1700px;
+}
+
+.boutonburger {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
